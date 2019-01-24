@@ -1,5 +1,4 @@
-`
-let a = 0;
-a++;
-`
+`let a = 0;`
+`a++;`
+
 # swaggiamolo bro
