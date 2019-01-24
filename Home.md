@@ -1,1 +1,1 @@
-Welcome to the JavascriptProjectSkeleton wiki!
+#**** Welcome to the JavascriptProjectSkeleton wiki!
