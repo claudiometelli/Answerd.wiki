@@ -1,4 +1,15 @@
 ## prova 1 wiki
-`let a= 0;
-let b = 1
-console.log(a + b);`
+```javascript
+MySpecificPurposeCookies = function() {
+  return {
+    get: function(name) {
+      return Cookies.get(name);
+    },
+    set: function(name, value, attributes) {
+      Cookies.set(name, value, attributes);
+    },
+    remove: function(name, attributes) {
+      Cookies.remove(name, attributes);
+    }
+  };
+};
