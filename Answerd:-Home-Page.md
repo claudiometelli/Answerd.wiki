@@ -5,3 +5,5 @@ let str = 'Prova di codice';
 console.log(str);
 ```
 ### Continuazione
+
+[frutta](www.metellifrutta.com)
